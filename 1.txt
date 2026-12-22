@@ -1,2 +1,4 @@
 new row in 1.txt file
 stashed row
+fix in 1.txt
+My fix in 1.txt
